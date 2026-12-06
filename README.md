@@ -31,21 +31,26 @@ See the [User's Guide](Users%20Guide.md) for downloads, runtimes, installation a
 
 ## 🛠️ Statistics
 
-![VB.NET](https://img.shields.io/badge/Language-VB.NET-blue)
+![Lang](https://img.shields.io/badge/Language-VB.NET-blue)
+<br>
 ![API](https://img.shields.io/badge/API-User32-lightblue)
 ![API](https://img.shields.io/badge/API-Registry-lightblue)
-![RUNTIME](https://img.shields.io/badge/Runtime-.NET%204.8-lightblue)
-![RUNTIME](https://img.shields.io/badge/Runtime-.NET%208.0-lightblue)
-![RUNTIME](https://img.shields.io/badge/Runtime-.NET%2010.0-lightblue)
-![VS](https://img.shields.io/badge/IDE-Visual%20Studio-purple)
+<br>
+![Runtime](https://img.shields.io/badge/Runtime-.NET%204.8-lightblue)
+![Runtime](https://img.shields.io/badge/Runtime-.NET%208.0-lightblue)
+![Runtime](https://img.shields.io/badge/Runtime-.NET%2010.0-lightblue)
+<br>
+![IDE](https://img.shields.io/badge/IDE-Visual%20Studio-purple)
 <br>
 ![status](https://img.shields.io/badge/status-completed-brightgreen) 
-![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/RemusRigo/BezierScreenSaver-VB.NET/total)
+<br>
+![Downloads](https://img.shields.io/github/downloads/RemusRigo/BezierScreenSaver-VB.NET/total)
 
 
 
 ## 🗺️ Roadmap
 
+* 2026-12-06: Fix: IDE error for multiple frameworks
 * 2026-11-12: Add: Live preview in the Windows Screen Saver Settings dialog
 * 2026-11-11: Add: Settings (trail length, speed); Fix: full-screen coverage on every monitor
 * 2026-11-11: Add: Multi-monitor support
