@@ -10,14 +10,14 @@ Each release contains one folder per framework and architecture:
 
 |Folder|Target Framework|Architecture|Required Runtime|
 |-|-|-|-|
-|`net48 x64`|.NET Framework 4.8|64-bit|Built into Windows 10/11 ([.NET Framework 4.8](https://dotnet.microsoft.com/download/dotnet-framework/net48) for older systems)|
-|`net48 x86`|.NET Framework 4.8|32-bit|Built into Windows 10/11 ([.NET Framework 4.8](https://dotnet.microsoft.com/download/dotnet-framework/net48) for older systems)|
+|`net4.8 x64`|.NET Framework 4.8|64-bit|Built into Windows 10/11 ([.NET Framework 4.8](https://dotnet.microsoft.com/download/dotnet-framework/net48) for older systems)|
+|`net4.8 x86`|.NET Framework 4.8|32-bit|Built into Windows 10/11 ([.NET Framework 4.8](https://dotnet.microsoft.com/download/dotnet-framework/net48) for older systems)|
 |`net8.0 x64`|.NET 8.0|64-bit|[.NET 8.0 Desktop Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/8.0)|
 |`net8.0 x86`|.NET 8.0|32-bit|[.NET 8.0 Desktop Runtime (x86)](https://dotnet.microsoft.com/download/dotnet/8.0)|
 |`net10.0 x64`|.NET 10.0|64-bit|[.NET 10.0 Desktop Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/10.0)|
 |`net10.0 x86`|.NET 10.0|32-bit|[.NET 10.0 Desktop Runtime (x86)](https://dotnet.microsoft.com/download/dotnet/10.0)|
 
-> **Which one do I need?** If you are not sure, use **`net48 x64`**: it runs on any 64-bit
+> **Which one do I need?** If you are not sure, use **`net4.8 x64`**: it runs on any 64-bit
 > Windows 10/11 without installing anything.
 > For the .NET 8.0 / 10.0 builds you need the **Desktop Runtime** of that version;
 > the plain ".NET Runtime" is not enough.
@@ -34,11 +34,11 @@ Look for a `Microsoft.WindowsDesktop.App 8.x` or `10.x` line.
 
 ## Install
 
-1. Download and extract the folder that matches your system (see the table above), e.g. `net48 x64`.
+1. Download and extract the folder that matches your system (see the table above), e.g. `net4.8 x64`.
 2. Copy the **whole folder** to a permanent location, for example:
    `D:\My Apps\Bezier ScreenSaver\`
    The folder must contain all of its files; the screensaver won't start if any of them is missing:
-   * `net48` folders: `BezierSS.scr`, `BezierSS.scr.config`
+   * `net4.8` folders: `BezierSS.scr`, `BezierSS.scr.config`
    * `net8.0` / `net10.0` folders: `BezierSS.scr`, `BezierSS.dll`, `BezierSS.dll.config`,
      `BezierSS.deps.json`, `BezierSS.runtimeconfig.json`
 3. Right-click `BezierSS.scr` and choose **Install**.
